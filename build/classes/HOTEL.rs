@@ -1,0 +1,17 @@
+hotel.HOTEL$1
+hotel.HOTEL$2
+hotel.HOTEL$3
+hotel.HOTEL$4
+hotel.HOTEL$5
+hotel.HOTEL$6
+hotel.HOTEL$7
+hotel.HOTEL$8
+hotel.HOTEL$9
+hotel.HOTEL
+hotel.HOTEL$11
+hotel.HOTEL$12
+hotel.HOTEL$10
+hotel.HOTEL$15
+hotel.HOTEL$16
+hotel.HOTEL$13
+hotel.HOTEL$14

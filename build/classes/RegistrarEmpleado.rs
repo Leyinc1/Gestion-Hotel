@@ -1,0 +1,10 @@
+hotel.RegistrarEmpleado$7
+hotel.RegistrarEmpleado$6
+hotel.RegistrarEmpleado$9
+hotel.RegistrarEmpleado$8
+hotel.RegistrarEmpleado$3
+hotel.RegistrarEmpleado$2
+hotel.RegistrarEmpleado$5
+hotel.RegistrarEmpleado$4
+hotel.RegistrarEmpleado$1
+hotel.RegistrarEmpleado

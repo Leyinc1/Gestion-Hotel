@@ -1,0 +1,11 @@
+hotel.CrearUsuarioEmpleado$1
+hotel.CrearUsuarioEmpleado$2
+hotel.CrearUsuarioEmpleado$3
+hotel.CrearUsuarioEmpleado$4
+hotel.CrearUsuarioEmpleado$5
+hotel.CrearUsuarioEmpleado$6
+hotel.CrearUsuarioEmpleado$7
+hotel.CrearUsuarioEmpleado
+hotel.CrearUsuarioEmpleado$8
+hotel.CrearUsuarioEmpleado$9
+hotel.CrearUsuarioEmpleado$10

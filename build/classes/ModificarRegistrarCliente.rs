@@ -1,0 +1,12 @@
+hotel.ModificarRegistrarCliente$3
+hotel.ModificarRegistrarCliente$4
+hotel.ModificarRegistrarCliente$5
+hotel.ModificarRegistrarCliente$10$1
+hotel.ModificarRegistrarCliente$10
+hotel.ModificarRegistrarCliente$6
+hotel.ModificarRegistrarCliente
+hotel.ModificarRegistrarCliente$1
+hotel.ModificarRegistrarCliente$2
+hotel.ModificarRegistrarCliente$7
+hotel.ModificarRegistrarCliente$8
+hotel.ModificarRegistrarCliente$9

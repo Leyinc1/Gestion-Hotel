@@ -1,0 +1,13 @@
+hotel.RegistrarHabitacion$4
+hotel.RegistrarHabitacion$11$1
+hotel.RegistrarHabitacion$3
+hotel.RegistrarHabitacion$6
+hotel.RegistrarHabitacion$5
+hotel.RegistrarHabitacion$2
+hotel.RegistrarHabitacion$1
+hotel.RegistrarHabitacion$8
+hotel.RegistrarHabitacion$7
+hotel.RegistrarHabitacion$9
+hotel.RegistrarHabitacion
+hotel.RegistrarHabitacion$10
+hotel.RegistrarHabitacion$11

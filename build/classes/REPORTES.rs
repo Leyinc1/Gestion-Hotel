@@ -1,0 +1,10 @@
+hotel.REPORTES
+hotel.REPORTES$TipoReporte
+hotel.AccionReporte
+hotel.REPORTES$AccionReporte
+hotel.REPORTES$1
+hotel.REPORTES$2
+hotel.REPORTES$3
+hotel.REPORTES$4
+hotel.REPORTES$5
+hotel.REPORTES$TipoReporte$AccionReporte

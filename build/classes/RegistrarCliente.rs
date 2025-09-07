@@ -1,0 +1,13 @@
+hotel.RegistrarCliente$4
+hotel.RegistrarCliente
+hotel.RegistrarCliente$3
+hotel.RegistrarCliente$2
+hotel.RegistrarCliente$1
+hotel.RegistrarCliente$8
+hotel.RegistrarCliente$7
+hotel.RegistrarCliente$6
+hotel.RegistrarCliente$5
+hotel.RegistrarCliente$10
+hotel.RegistrarCliente$11
+hotel.RegistrarCliente$9
+hotel.RegistrarCliente$11$1

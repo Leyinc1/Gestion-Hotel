@@ -1,0 +1,5 @@
+hotel.EMPLEADO$1
+hotel.EMPLEADO$2
+hotel.EMPLEADO
+hotel.EMPLEADO$3
+hotel.EMPLEADO$4

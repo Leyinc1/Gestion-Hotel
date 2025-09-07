@@ -1,0 +1,10 @@
+hotel.CLIENTE$2
+hotel.CLIENTE$3
+hotel.CLIENTE$1
+hotel.CLIENTE
+hotel.CLIENTE$6
+hotel.CLIENTE$7
+hotel.CLIENTE$4
+hotel.CLIENTE$5
+hotel.CLIENTE$8
+hotel.CLIENTE$9
